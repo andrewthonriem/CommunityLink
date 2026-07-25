@@ -838,7 +838,7 @@
       const bkd  = S.bmarks.has(o.id);
       const live = o.source === 'jsearch';
       return `<div class="cl-card" ${live?'':`data-open="${o.id}"`} role="button" tabindex="0" ${live?`onclick="window.open('${esc(o.url)}','_blank')"`:''}>
-        ${live ? `<span class="cl-tag" style="background:rgba(11,60,38,.08);color:var(--forest)">Job · Live ↗</span>` : ''}
+        ${live ? `<span class="cl-tag" style="background:rgba(11,60,38,.08);color:var(--forest)">Job · Live</span>` : ''}
         ${!live && S.role!=='guest' ? `<button class="cl-bookmark ${bkd?'saved':''}" data-bm="${o.id}">${ic(bkd?'bookmarkFilled':'bookmarkOutline')}</button>` : ''}
         ${!live ? `<span class="cl-tag">${esc(o.type)}</span>` : ''}
         ${o.poster_image ? `<img src="${esc(o.poster_image)}" alt="Event poster" class="cl-card-poster" onerror="this.remove()"/>` : ''}
@@ -850,7 +850,7 @@
         ${o.desc?`<div style="font-size:12px;color:var(--ink-mid);margin-top:6px;line-height:1.5">${esc(o.desc.slice(0,120))}${o.desc.length>120?'…':''}</div>`:''}
         <div class="meta-row" style="margin-top:10px">
           <span class="cl-deadline ${urg?'urgent':''}">${o.deadline?'Closes '+fmt(o.deadline):'Apply directly'}</span>
-          ${live?`<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer" class="cl-btn cl-btn-primary cl-btn-sm" onclick="event.stopPropagation()">Apply ↗</a>`:''}
+          ${live?`<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer" class="cl-btn cl-btn-primary cl-btn-sm" onclick="event.stopPropagation()">Apply</a>`:''}
           ${urg&&!live?`<span style="color:var(--peach-dark);font-size:11px">${ic('clock')} Soon</span>`:''}
         </div></div>`;
     }).join('')}</div>`;
@@ -876,7 +876,7 @@
           ${o.event_date?`<div class="box"><div class="k">Event date</div><div class="v">${fmt(o.event_date)}</div></div>`:''}
         </div>
         <div class="cl-detail-actions">
-          <a href="${esc(o.url)}" class="cl-btn cl-btn-primary" target="_blank" rel="noopener noreferrer">Apply / Learn more ↗</a>
+          <a href="${esc(o.url)}" class="cl-btn cl-btn-primary" target="_blank" rel="noopener noreferrer">Apply / Learn more</a>
           ${S.role!=='guest'
             ? `<button class="cl-btn cl-btn-ghost" data-bm="${o.id}">${bkd?'Saved ✓':'Save for later'}</button>`
             : `<button class="cl-btn cl-btn-ghost" data-auth="register">Sign in to save</button>`}
