@@ -24,22 +24,22 @@ Built by **Andrew Thon Riem Alier** — African Leadership University.
 
 ## Overview
 
-CommunityLink addresses South Sudan's opportunity information gap — only 15.7% of the population is online, yet scholarships, jobs, and training programmes exist. This platform makes them visible, searchable, and accessible in one place.
+CommunityLink addresses South Sudan's opportunity information gap, only 15.7% (approximately 1.9 million people) of the population has access to internet, yet scholarships, jobs, and training programmes exist. This platform makes them visible, searchable, and accessible in one place.
 
-The Flask backend serves both the REST API (`/api/...`) and the static frontend (`user.html`, `user.js`, `styles.css`) from the same process. There is no separate frontend build step. The admin dashboard is not a separate page — it's a role-gated view inside the same single-page app (`user.js`), reachable by logging in with an admin account, or via the **Ctrl+Shift+A** shortcut.
+The Flask backend serves both the REST API (`/api/...`) and the static frontend (`user.html`, `user.js`, `styles.css`) from the same process. There is no separate frontend build step. The admin dashboard is not a separate page, it's a role-gated view inside the same single-page app (`user.js`), reachable by logging in with an admin account, or via the **Ctrl+Shift+A** shortcut.
 
 ---
 
 ## Features
 
 **Discovery & catalogue**
-- Public catalogue — browse community-posted listings and live JSearch jobs in one place
-- Search & filters — keyword, category, location, and deadline (open / closing in 7 days / closing in 30 days)
+- Public catalogue: browse community-posted listings and live JSearch jobs in one place
+- Search & filters: keyword, category, location, and deadline (open / closing in 7 days / closing in 30 days)
 - Personalised recommendations based on profile interests, goals, and location
 - Bookmarks with automatic 7-day deadline reminders
 - Reviews & ratings (one per user per listing; requires ~30s viewing the listing first)
 - Discussion forum on every listing, and peer-to-peer sharing by email
-- Deadline enforcement — expired listings are automatically hidden from the public catalogue
+- Deadline enforcement: expired listings are automatically hidden from the public catalogue
 
 **Accounts & security**
 - JWT authentication with 7-day access tokens
@@ -57,7 +57,7 @@ The Flask backend serves both the REST API (`/api/...`) and the static frontend 
 
 **Administration**
 - Approve/reject organisations and listings
-- User management — suspend, unsuspend, permanently delete accounts
+- User management; suspend, unsuspend, permanently delete accounts
 - Moderate flagged reviews and reported listings
 - Platform-wide broadcast notifications (all users, by account type, or by country)
 - Admin audit log of every administrative action
@@ -65,12 +65,12 @@ The Flask backend serves both the REST API (`/api/...`) and the static frontend 
 **Notifications**
 - In-app notification bell with unread badge
 - New-match alerts when a listing goes live matching a member's profile
-- Deadline reminders and a weekly digest — both run as background jobs
+- Deadline reminders and a weekly digest, both run as background jobs
 - All of the above optionally mirrored to email (dev mode: printed to console)
 
 **Other**
-- Live jobs — JSearch/RapidAPI integration with automatic retry on transient failures
-- Responsive design — works on desktop and mobile
+- Live jobs: JSearch/RapidAPI integration with automatic retry on transient failures
+- Responsive design: works on desktop and mobile
 
 ---
 
