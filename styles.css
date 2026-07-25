@@ -10,14 +10,14 @@
   --forest-lite: #3D8A35;
   --cream:       #FBF5DD;
   --cream-dark:  #E7E1B1;
-  --peach:       #306D29;
-  --peach-dark:  #0D530E;
-  --peach-pale:  #E7E1B1;
-  --ink:         #0D530E;
-  --ink-mid:     #306D29;
-  --ink-lite:    #5A7A4A;
+  --peach:       #E27D60;
+  --peach-dark:  #C45A32;
+  --peach-pale:  #FDEEE8;
+  --ink:         #1A1A1A;
+  --ink-mid:     #444444;
+  --ink-lite:    #777777;
   --white:       #FFFFFF;
-  --line:        #E7E1B1;
+  --line:        #E2E2E2;
   --radius-card: 20px;
   --radius-arch: 50% 50% 0 0 / 40% 40% 0 0;
 }
