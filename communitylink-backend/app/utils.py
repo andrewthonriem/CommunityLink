@@ -1,3 +1,4 @@
+import threading
 from datetime import date
 from functools import wraps
 from flask import jsonify, current_app
@@ -50,14 +51,17 @@ def send_mail(to, subject, body):
         print(body)
         print('=' * 70 + '\n')
         return True
-    try:
-        msg = Message(subject, recipients=[to], body=body)
-        mail.send(msg)
-        print(f'[MAIL] Sent to {to}: {subject}')
-        return True
-    except Exception as exc:
-        print(f'[MAIL ERROR] Failed to send to {to}: {exc}')
-        return False
+    app = current_app._get_current_object()
+    def _send():
+        with app.app_context():
+            try:
+                msg = Message(subject, recipients=[to], body=body)
+                mail.send(msg)
+                print(f'[MAIL] Sent to {to}: {subject}')
+            except Exception as exc:
+                print(f'[MAIL ERROR] Failed to send to {to}: {exc}')
+    threading.Thread(target=_send, daemon=True).start()
+    return True
 
 
 # ── In-platform notifications (FR-7.4) ───────────────────────────────────────

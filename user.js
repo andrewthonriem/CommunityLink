@@ -4,6 +4,9 @@
 (function () {
   'use strict';
 
+  // Keep Render free tier alive — ping every 10 min
+  setInterval(() => fetch('/api/health').catch(() => {}), 10 * 60 * 1000);
+
   // ── API ──────────────────────────────────────────────────────────────────
   const API = (window.location.hostname === 'localhost' ||
                window.location.hostname === '127.0.0.1')

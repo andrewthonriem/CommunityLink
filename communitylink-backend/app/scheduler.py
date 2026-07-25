@@ -92,7 +92,7 @@ def init_scheduler(app):
 
     scheduler = BackgroundScheduler(daemon=True)
     scheduler.add_job(lambda: _run_deadline_reminders(app), 'interval', hours=24,
-                       id='deadline_reminders', next_run_time=datetime.utcnow())
+                       id='deadline_reminders', next_run_time=datetime.utcnow() + timedelta(minutes=2))
     scheduler.add_job(lambda: _run_weekly_digest(app), 'interval', weeks=1,
                        id='weekly_digest')
     scheduler.start()
