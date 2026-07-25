@@ -32,7 +32,6 @@ def seed_admin():
                 password_hash=bcrypt.generate_password_hash(admin_password).decode(),
                 country='South Sudan',
                 user_type='admin',
-                is_verified=True,
             )
             db.session.add(admin)
             db.session.commit()
