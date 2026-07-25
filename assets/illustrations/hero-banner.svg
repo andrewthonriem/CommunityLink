@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="CommunityLink — connecting people with opportunities">
+  <!-- Background -->
+  <rect width="800" height="220" fill="#0B3C26"/>
+
+  <!-- Decorative circles -->
+  <circle cx="680" cy="30"  r="90" fill="rgba(255,255,255,0.03)"/>
+  <circle cx="120" cy="190" r="70" fill="rgba(255,255,255,0.03)"/>
+
+  <!-- Connection network lines -->
+  <line x1="200" y1="110" x2="340" y2="70"  stroke="#E27D60" stroke-width="1.5" stroke-opacity="0.4"/>
+  <line x1="340" y1="70"  x2="460" y2="130" stroke="#E27D60" stroke-width="1.5" stroke-opacity="0.4"/>
+  <line x1="460" y1="130" x2="600" y2="90"  stroke="#E27D60" stroke-width="1.5" stroke-opacity="0.4"/>
+  <line x1="340" y1="70"  x2="460" y2="50"  stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <line x1="200" y1="110" x2="260" y2="150" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <line x1="600" y1="90"  x2="660" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+
+  <!-- Person nodes -->
+  <circle cx="200" cy="110" r="22" fill="#174D34" stroke="#E27D60" stroke-width="2"/>
+  <circle cx="200" cy="104" r="7"  fill="#E27D60"/>
+  <path   d="M186 122c0-8 6-13 14-13s14 5 14 13" fill="#E27D60"/>
+
+  <circle cx="340" cy="70"  r="22" fill="#174D34" stroke="#7BC67B" stroke-width="2"/>
+  <circle cx="340" cy="64"  r="7"  fill="#7BC67B"/>
+  <path   d="M326 82c0-8 6-13 14-13s14 5 14 13" fill="#7BC67B"/>
+
+  <circle cx="460" cy="130" r="22" fill="#174D34" stroke="#E27D60" stroke-width="2"/>
+  <circle cx="460" cy="124" r="7"  fill="#E27D60"/>
+  <path   d="M446 142c0-8 6-13 14-13s14 5 14 13" fill="#E27D60"/>
+
+  <circle cx="600" cy="90"  r="22" fill="#174D34" stroke="#7BC67B" stroke-width="2"/>
+  <circle cx="600" cy="84"  r="7"  fill="#7BC67B"/>
+  <path   d="M586 102c0-8 6-13 14-13s14 5 14 13" fill="#7BC67B"/>
+
+  <!-- Opportunity badges floating -->
+  <rect x="270" y="38" width="90" height="22" rx="11" fill="#E27D60" opacity="0.9"/>
+  <text x="315" y="53" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">Scholarship</text>
+
+  <rect x="390" y="148" width="70" height="22" rx="11" fill="#1E6040" stroke="#7BC67B" stroke-width="1.5"/>
+  <text x="425" y="163" font-family="sans-serif" font-size="10" font-weight="700" fill="#7BC67B" text-anchor="middle">Training</text>
+
+  <rect x="510" y="58" width="80" height="22" rx="11" fill="#E27D60" opacity="0.9"/>
+  <text x="550" y="73" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">Fellowship</text>
+
+  <!-- CommunityLink wordmark area -->
+  <circle cx="700" cy="160" r="36" fill="#1E6040" stroke="#E27D60" stroke-width="2"/>
+  <text x="700" y="155" font-family="serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">CL</text>
+  <text x="700" y="172" font-family="sans-serif" font-size="8" fill="#E27D60" text-anchor="middle">CONNECT</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="Admin dashboard card illustration">
+  <rect width="220" height="120" rx="20" fill="#2f6b3d"/>
+  <rect x="18" y="18" width="184" height="84" rx="16" fill="#1a4a28" stroke="#4e9f5a" stroke-width="2"/>
+  <rect x="34" y="36" width="72" height="10" rx="5" fill="#eafbea"/>
+  <rect x="34" y="56" width="112" height="8" rx="4" fill="#a8dba8"/>
+  <rect x="34" y="72" width="84" height="8" rx="4" fill="#7bc67b"/>
+  <path d="M152 72h26v20h-26z" fill="#2f6b3d"/>
+  <path d="M144 80h18" stroke="#eafbea" stroke-width="6" stroke-linecap="round"/>
+  <path d="M158 64h16" stroke="#7bc67b" stroke-width="6" stroke-linecap="round"/>
+</svg>

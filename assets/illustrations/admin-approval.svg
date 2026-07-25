@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-label="Admin approval workflow">
+  <rect width="360" height="180" rx="16" fill="#0B3C26"/>
+
+  <!-- Step 1: Org submits -->
+  <rect x="20" y="50" width="80" height="80" rx="14" fill="#174D34" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <circle cx="60" cy="76" r="14" fill="#E27D60"/>
+  <text x="60" y="81" font-family="sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">ORG</text>
+  <text x="60" y="110" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.7)" text-anchor="middle">Submits</text>
+  <text x="60" y="122" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.7)" text-anchor="middle">Listing</text>
+
+  <!-- Arrow 1 -->
+  <path d="M108 90 h30" stroke="#E27D60" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="138,86 146,90 138,94" fill="#E27D60"/>
+
+  <!-- Step 2: Pending -->
+  <rect x="150" y="50" width="80" height="80" rx="14" fill="#FCEFD9"/>
+  <rect x="166" y="68" width="48" height="6" rx="3" fill="#B5541A"/>
+  <rect x="166" y="82" width="36" height="6" rx="3" fill="#E27D60" opacity="0.6"/>
+  <rect x="166" y="96" width="42" height="6" rx="3" fill="#E27D60" opacity="0.4"/>
+  <text x="190" y="120" font-family="sans-serif" font-size="9" font-weight="700" fill="#B5541A" text-anchor="middle">PENDING</text>
+
+  <!-- Arrow 2 -->
+  <path d="M238 90 h30" stroke="#E27D60" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="268,86 276,90 268,94" fill="#E27D60"/>
+
+  <!-- Step 3: Admin approves -->
+  <rect x="280" y="50" width="60" height="38" rx="10" fill="#1E6040"/>
+  <path d="M295 69 l8 8 14-14" stroke="#7BC67B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="310" y="104" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.7)" text-anchor="middle">Admin</text>
+  <text x="310" y="116" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.7)" text-anchor="middle">Approves</text>
+
+  <!-- Down arrow -->
+  <path d="M310 124 v16" stroke="#7BC67B" stroke-width="2"/>
+  <polygon points="306,140 314,140 310,148" fill="#7BC67B"/>
+
+  <!-- Step 4: Live badge -->
+  <rect x="276" y="150" width="68" height="20" rx="10" fill="#7BC67B"/>
+  <text x="310" y="164" font-family="sans-serif" font-size="10" font-weight="700" fill="#0B3C26" text-anchor="middle">LIVE ✓</text>
+
+  <!-- Title -->
+  <text x="180" y="30" font-family="sans-serif" font-size="12" font-weight="700" fill="rgba(255,255,255,0.9)" text-anchor="middle">Listing Approval Workflow</text>
+</svg>
