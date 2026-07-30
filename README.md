@@ -1,8 +1,8 @@
 # CommunityLink
 
-CommunityLink is a web platform connecting South Sudanese students, youth, and job-seekers with opportunities — scholarships, internships, fellowships, jobs, mentorships, and events — posted by verified organisations and approved by an admin, plus live jobs pulled from the JSearch API via RapidAPI.
+CommunityLink is a web platform connecting South Sudanese students, youth, and job-seekers with opportunities, scholarships, internships, fellowships, jobs, mentorships, and events posted by verified organisations and approved by an admin, plus live jobs pulled from the JSearch API via RapidAPI.
 
-Built by **Andrew Thon Riem Alier** — African Leadership University.
+Built by **Andrew Thon Riem Alier** : African Leadership University.
 
 ---
 
@@ -166,7 +166,7 @@ The live jobs feature requires a RapidAPI key. This takes about 2 minutes and is
 5. Paste it into your `.env` file as `JSEARCH_KEY=your-copied-key`
 
 > **Why isn't the key included in the repo?**
-> API keys are credentials — committing them to a public GitHub repository exposes them to automated bots that scrape and abuse them within minutes. The `.env` file is listed in `.gitignore` so it is never committed. This is standard practice for all real-world projects. Each developer (or evaluator) uses their own free key.
+> API keys are credentials, committing them to a public GitHub repository exposes them to automated bots that scrape and abuse them within minutes. The `.env` file is listed in `.gitignore` so it is never committed. This is standard practice for all real-world projects. Each developer (or evaluator) uses their own free key.
 
 ### 5. About email
 
